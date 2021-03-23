@@ -1,0 +1,9 @@
+Challenge
+There is a ship that need to be fill with cargo. Ship have containers that have maximum space 2, and maximum weight of cargo 10.
+There is a list of cargos where numbers represent their weight:
+[9, 2, 6, 4, 3, 1, 10, 8, 8, 4, 7, 2]
+Containers are max 2 elements list: e.g [2, 4], [10], [7, 2]
+You need to write algorithm that optimise packing cargo to ship with the mimum containers used.
+Sample:
+in: [9, 2, 6, 4, 3, 1, 10, 8, 8, 4, 7, 2]
+out: [2, 8], [3, 7], [10], [9, 1], [6, 4], [8, 2], [4], containers: 7
